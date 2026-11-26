@@ -89,6 +89,9 @@
     .tag { font-size: .8rem; padding: .3rem .55rem; border-radius: 999px; background: color-mix(in oklab, var(--text) 12%, transparent); color: var(--text) }
     .actions { display: flex; gap: .6rem; flex-wrap: wrap }
     .btn.small { padding: .5rem .75rem; border-radius: 10px; font-weight: 600 }
+    .card.featured { grid-column: span 12; border: 1px solid color-mix(in oklab, var(--brand) 45%, transparent) }
+    .card ul { color: var(--muted); line-height: 1.6; padding-left: 1.2rem }
+    .badge { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .02em; padding: .25rem .6rem; border-radius: 999px; background: color-mix(in oklab, var(--brand) 18%, transparent); color: var(--brand-2); margin-bottom: .5rem }
 
     .about { background: color-mix(in oklab, var(--text) 6%, transparent); border: 1px solid color-mix(in oklab, var(--text) 8%, transparent); border-radius: var(--radius); padding: 1.6rem }
     footer { padding: 2.5rem 0 4rem; color: var(--muted) }
@@ -139,8 +142,26 @@
 
     <section id="dashboards" aria-labelledby="dashboards-title">
       <div class="container">
-        <h2 id="dashboards-title">📊 Tableau Dashboards</h2>
+        <h2 id="dashboards-title">📊 Dashboards & Analytics</h2>
         <div class="grid">
+          <article class="card featured" aria-labelledby="dubai-re">
+            <span class="badge">New · Featured project</span>
+            <h3 id="dubai-re">Dubai Residential Real Estate: 2026 Market Performance</h3>
+            <p>End-to-end analysis of <strong>144,000+ official Dubai Land Department sales transactions</strong> (Jan to Nov 2026). I cleaned the data in SQL, designed market KPIs and built an interactive dashboard with filters by property type, status and area.</p>
+            <ul>
+              <li>Sales value fell 48% from Q1 to Q3 while price per sq ft held steady, which points to a shift towards smaller units rather than a price crash.</li>
+              <li>Off-plan share fell from 80% (Apr) to 65% (Nov), so buyers are moving towards ready homes.</li>
+              <li>Prices rose in emerging southern areas (Jabal Ali First +11%) and fell in premium areas (Business Bay −20%).</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">SQL (DuckDB)</span><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">KPI Design</span><span class="tag">Data Cleaning</span><span class="tag">Real Estate</span><span class="tag">UAE</span>
+            </div>
+            <div class="actions">
+              <a class="btn small primary" href="https://gantaswethanjali.github.io/dubai-real-estate-analysis/" target="_blank" rel="noopener noreferrer">View Live Dashboard →</a>
+              <a class="btn small ghost" href="https://github.com/gantaswethanjali/dubai-real-estate-analysis" target="_blank" rel="noopener noreferrer">Code & Case Study →</a>
+            </div>
+          </article>
+
           <article class="card" aria-labelledby="etmp">
             <h3 id="etmp">Energy Transition Market Pulse</h3>
             <p>Interactive investment map tracking capital flows across the European energy transition ecosystem.</p>
@@ -267,7 +288,7 @@
           <p>I’m <strong>Swethanjali Ganta</strong>, a Data Analyst with experience in AI, automation, and analytics. I hold an MSc in Artificial Intelligence & Big Data from Anglia Ruskin University and have worked with Apple and Infosys on data‑driven performance insights and automation. I love turning data into clear, actionable stories.</p>
           <p class="pillbar" aria-label="Status">
             <span class="pill" title="Open to work">Open to opportunities</span>
-            <span class="pill" title="UK">Cambridge, UK</span>
+            <span class="pill" title="Location">Based in India · open to relocation</span>
           </p>
         </div>
       </div>
